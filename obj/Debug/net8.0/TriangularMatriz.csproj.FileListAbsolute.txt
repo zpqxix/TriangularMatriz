@@ -1,0 +1,14 @@
+C:\Users\Zuleta\TriangularMatriz\bin\Debug\net8.0\TriangularMatriz.exe
+C:\Users\Zuleta\TriangularMatriz\bin\Debug\net8.0\TriangularMatriz.deps.json
+C:\Users\Zuleta\TriangularMatriz\bin\Debug\net8.0\TriangularMatriz.runtimeconfig.json
+C:\Users\Zuleta\TriangularMatriz\bin\Debug\net8.0\TriangularMatriz.dll
+C:\Users\Zuleta\TriangularMatriz\bin\Debug\net8.0\TriangularMatriz.pdb
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.AssemblyInfoInputs.cache
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.AssemblyInfo.cs
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.csproj.CoreCompileInputs.cache
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.dll
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\refint\TriangularMatriz.dll
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.pdb
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\TriangularMatriz.genruntimeconfig.cache
+C:\Users\Zuleta\TriangularMatriz\obj\Debug\net8.0\ref\TriangularMatriz.dll
